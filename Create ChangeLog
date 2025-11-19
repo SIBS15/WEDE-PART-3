@@ -1,1 +1,57 @@
+2025-10-27
 
+Implemented feedback from Part 2
+
+Corrected responsive issues affecting navigation menu.
+
+Adjusted mobile media query breakpoint from 768px → 800px.
+
+Updated CSS color contrast for accessibility.
+
+Files Modified: css/style.css, index.html
+
+2025-10-30
+
+Added Lightbox Feature
+
+Implemented gallery section and JavaScript overlay logic.
+
+Files Modified: services.html, js/scripts.js, css/style.css
+
+2025-10-31
+
+Integrated Google Maps Embed
+
+Added iframe to contact page.
+
+Files Modified: contact.html
+
+2025-11-02
+
+Added Dynamic Filtering for Services
+
+Added search bar and JS filter logic.
+
+Files Modified: services.html, js/scripts.js
+
+2025-11-04
+
+Form Validation & Submission Enhancements
+
+Applied HTML5 constraints to enquiry.html.
+
+Added custom JS response message.
+
+Integrated Formspree in contact.html.
+
+Files Modified: enquiry.html, contact.html, js/scripts.js
+
+2025-11-05
+
+SEO File Creation
+
+Added sitemap.xml and robots.txt.
+
+Updated meta titles/descriptions across all pages.
+
+Files Modified: all .html files + new SEO files.
